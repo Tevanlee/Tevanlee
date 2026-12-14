@@ -16,7 +16,7 @@ Currently working independently through [TLJ Studio](https://tlj-studio.space/).
 
 **Frontend Development**
 
-- Vue.js, Nuxt, Angular
+- Vue.js, React, Angular, Nuxt, Next
 - TypeScript, JavaScript
 - HTML5, CSS3, SCSS
 - Component Architecture & Design Systems
